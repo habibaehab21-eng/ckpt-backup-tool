@@ -1,0 +1,26 @@
+[PASS]  1. usage error exits 2
+[PASS]  2. init repository
+[PASS]  3. init twice is refused
+[PASS]  4. backup before any db exists fails
+[PASS]  5. create bank accounts
+[PASS]  6. run 1500 transfers w/ checkpoints
+[PASS]  7. bank invariant holds
+[PASS]  8. full backup
+[PASS]  9. put a key
+[PASS] 10. incremental backup reuses chunks
+[PASS] 11. list shows both snapshots
+[PASS] 12. stats shows dedup ratio
+[PASS] 13. verify all OK
+[PASS] 14. restore latest
+[PASS] 15. restored key is present
+[PASS] 16. restored bank is consistent
+[PASS] 17. restore into non-empty dir refused
+[PASS] 18. point-in-time restore to LSN 1501
+[PASS] 19. key written after that LSN is absent
+[PASS] 20. LSN outside snapshot rejected
+[PASS] 21. unknown snapshot rejected
+[PASS] 22. verify detects corrupted chunk (exit 3)
+[PASS] 23. prune keeps newest, GCs chunks
+[PASS] 24. prune -keep 0 rejected
+
+All 24 end-to-end checks passed.

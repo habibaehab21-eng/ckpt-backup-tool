@@ -1,0 +1,66 @@
+﻿?   	ckpt/cmd/ckpt	[no test files]
+?   	ckpt/internal/bank	[no test files]
+=== RUN   TestSplitRoundTripAndBounds
+--- PASS: TestSplitRoundTripAndBounds (0.03s)
+=== RUN   TestAverageNearTarget
+    fastcdc_test.go:40: 892 chunks, average 9404 B
+--- PASS: TestAverageNearTarget (0.07s)
+=== RUN   TestLowEntropyInputStillTerminates
+--- PASS: TestLowEntropyInputStillTerminates (0.00s)
+=== RUN   TestShiftResilience
+    fastcdc_test.go:82: chunks reused after an 8-byte insert: FastCDC 99.6%, fixed-size 0.0%
+--- PASS: TestShiftResilience (0.04s)
+PASS
+ok  	ckpt/internal/chunker	1.375s
+?   	ckpt/internal/gui	[no test files]
+=== RUN   TestPutGetDeleteSurviveReopen
+--- PASS: TestPutGetDeleteSurviveReopen (0.05s)
+=== RUN   TestCheckpointThenRecover
+--- PASS: TestCheckpointThenRecover (0.44s)
+=== RUN   TestTornWALTailIsCut
+--- PASS: TestTornWALTailIsCut (0.04s)
+=== RUN   TestBitFlipInWALStopsReplay
+--- PASS: TestBitFlipInWALStopsReplay (0.04s)
+=== RUN   TestCorruptDataPageIsDetected
+--- PASS: TestCorruptDataPageIsDetected (0.04s)
+=== RUN   TestSecondWriterIsRejected
+--- PASS: TestSecondWriterIsRejected (0.01s)
+=== RUN   TestCrashBetweenCheckpointSteps
+--- PASS: TestCrashBetweenCheckpointSteps (0.05s)
+=== RUN   TestValidatePairDetectsCheckpointRace
+--- PASS: TestValidatePairDetectsCheckpointRace (0.04s)
+=== RUN   TestContentDefinedPagesStayStable
+    minidb_test.go:201: 3 of 185 pages changed
+--- PASS: TestContentDefinedPagesStayStable (0.02s)
+=== RUN   TestTruncateWAL
+--- PASS: TestTruncateWAL (0.02s)
+=== RUN   TestInputValidation
+--- PASS: TestInputValidation (0.02s)
+PASS
+ok  	ckpt/internal/minidb	2.043s
+=== RUN   TestBackupRestoreRoundTrip
+--- PASS: TestBackupRestoreRoundTrip (0.56s)
+=== RUN   TestSecondBackupIsIncremental
+    repo_test.go:91: first: 42 new chunks; second: 4 new, 38 reused
+--- PASS: TestSecondBackupIsIncremental (2.51s)
+=== RUN   TestVerifyDetectsBitRotAndRestoreRefuses
+--- PASS: TestVerifyDetectsBitRotAndRestoreRefuses (0.28s)
+=== RUN   TestMerkleRootCatchesEditedManifest
+--- PASS: TestMerkleRootCatchesEditedManifest (1.60s)
+=== RUN   TestPointInTimeRestore
+--- PASS: TestPointInTimeRestore (0.16s)
+=== RUN   TestRestoreNeverOverwritesSilently
+--- PASS: TestRestoreNeverOverwritesSilently (0.10s)
+=== RUN   TestPruneGarbageCollectsChunks
+--- PASS: TestPruneGarbageCollectsChunks (1.41s)
+=== RUN   TestErrorPaths
+--- PASS: TestErrorPaths (0.04s)
+=== RUN   TestOnlineBackupIsConsistentUnderLoad
+    repo_test.go:284: writer: 1025 transfers, 45 checkpoints, 23 deferred; 0/20 backups needed a retry
+--- PASS: TestOnlineBackupIsConsistentUnderLoad (2.53s)
+=== RUN   TestBackupRetriesWhenCheckpointRacesTheCopy
+--- PASS: TestBackupRetriesWhenCheckpointRacesTheCopy (0.05s)
+=== RUN   TestMerkleRootProperties
+--- PASS: TestMerkleRootProperties (0.00s)
+PASS
+ok  	ckpt/internal/repo	10.818s
